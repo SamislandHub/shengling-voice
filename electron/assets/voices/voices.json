@@ -1,0 +1,31 @@
+{
+  "voices": [
+    {
+      "id": "xi-yang-yang",
+      "name": "喜羊羊",
+      "tag": "阳光少年音 · 羊村最聪明",
+      "file": "xi-yang-yang.wav",
+      "text": "谢谢你们为我做了这么多啊，你们的心意我都记在心里了。",
+      "dur": 4.4,
+      "char": "喜"
+    },
+    {
+      "id": "hui-tai-lang",
+      "name": "灰太狼",
+      "tag": "反派狼王音 · 经典台词之王",
+      "file": "hui-tai-lang.wav",
+      "text": "我没办法混了，连我老婆都给我抢台词啊！我一定会回来的！",
+      "dur": 5.4,
+      "char": "灰"
+    },
+    {
+      "id": "lan-yang-yang",
+      "name": "懒羊羊",
+      "tag": "慵懒可爱音 · 干饭第一名",
+      "file": "lan-yang-yang.wav",
+      "text": "成功就是百分之九十九的天才加上百分之一的努力。",
+      "dur": 4.2,
+      "char": "懒"
+    }
+  ]
+}
